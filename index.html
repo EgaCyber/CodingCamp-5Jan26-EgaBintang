@@ -14,42 +14,44 @@
 
 <body>
     <!-- HEADER CONTENT -->
-    <header>
-    <h1 class="text font-bold text-2xl"> Do List Website - Ega Bintang</h1>
+    <header class="mb-3">
+    <h1 class="text font-bold text-2xl">To Do List Website - Ega Bintang</h1>
     </header>
 
     <!-- MAIN CONTENT -->
     <main></main>
     <!-- Form Section -->
-     <section>
-        <form>
+     <section class="mb-4">
+        <form class="flex gap-4 justify-center">
             <!-- To Do Input -->
-             <input class="border rounded p-2" type="text" id="todo-input" placeholder="Enter a new todo item">
+             <input class="border rounded p-2 ww-64" type="text" id="todo-input" placeholder="Enter a new todo item">
 
             <!-- Date Input -->
              <input class="border rounded p-2"type="date" id="todo-date" placeholder="Enter due date">
         </form>
 
         <!-- Add Button -->
+         <div class="flex justify-center mt-4"></div>
          <button onclick="addTodo()" class="bg-green-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded" type="button">Add Todo</button>
      </section>
 
      <!-- Action Section -->
-     <section class="flex pt-2 justify-beetwen">
+     <section class="flex justify-center gap-4 mb-5">
         <!-- Clear All Button -->
          <button onclick="removeAllTodo()" class="border rounded p-2 bg-red-500 text-white font-bold">Clear All Todo</button>
 
         <!-- Filter Options -->
-         <button class="border rounded p-2 bg-blue-500 text-white font-bold">Filter Todo</button>
+         <input type="date" id="filter-date" class="border rounded p-2 mr-2"/>
+         <button onclick="filterTodo()" class="border rounded p-2 bg-blue-500 text-white font-bold">Filter Todo</button>
      </section>
 
      <!-- Todo List Section -->
       <section class="pt-2">
         <header>
-            <h1 class="text-2xl font-semibold">List Of Todos</h1>
+            <h1 class="text-2xl font-semibold mb-3">List Of Todos</h1>
         </header>
 
-        <ul class="pt-2" id="todo-list">
+        <ul class="space-y-3" id="todo-list">
             <!-- Todo List Items will be dynamicly added here -->
              <li>No todos available</li>
         </ul>
